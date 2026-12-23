@@ -31,18 +31,6 @@ My interests include FPGA design, approximate computing, AI hardware acceleratio
 - **Article type:** Research article
 - **Link:** [Read the article](http://ijece.saminatech.ir/Article/48039)
 
----
-
-## 🧠 Research Interests
-
-- FPGA-based Neural-Network Implementation
-- CNN Hardware Acceleration
-- Approximate Computing and Approximate Adders
-- RTL Design and Digital Systems
-- FPGA Implementation and Optimization
-
----
-
 ## 🛠️ Technical Skills
 
 ### 🔹 FPGA & Digital Design
@@ -108,15 +96,23 @@ A small C++ project related to banking transactions. Additional technical detail
 
 ---
 
-## 🤝 Research & Collaboration
 
-I am interested in research collaboration related to:
+## 🔬 Research Interests & Collaboration
 
-- FPGA-based Neural-Network Design
+I am interested in research and collaborative projects in the following areas:
+
+- FPGA-based Neural Network Implementation
 - AI Hardware Acceleration
-- Approximate Computing
-- RTL Design and FPGA Optimization
-- Digital Hardware Systems
+- CNN Hardware Architecture and Design
+- Approximate Computing and Low-Power Arithmetic Circuits
+- RTL Design and Digital Systems
+- FPGA Implementation and Optimization
+- Timing and Power Optimization
+
+I am particularly interested in contributing to research projects focused on efficient hardware architectures for artificial intelligence applications.
+
+🤝 Open to academic research collaborations and technical projects in FPGA and AI hardware acceleration.
+
 
 ---
 
