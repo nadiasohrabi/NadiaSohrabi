@@ -1,16 +1,131 @@
-## Hi there 👋
+# 👋 Hi, I'm Nadia Sohrabi
 
-<!--
-**nadiasohrabi/NadiaSohrabi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### FPGA & Digital Design | Computer Architecture | Software Testing
 
-Here are some ideas to get you started:
+I hold an M.Sc. in Computer Architecture and have an academic research background in FPGA-based neural-network implementation. I also have **4 years of professional experience at Informatics Services Corporation**, primarily in Software Testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include FPGA design, approximate computing, AI hardware acceleration, and reliable software systems.
+
+---
+
+## 🎓 Education
+
+**M.Sc. in Computer Architecture**  
+[Amirkabir University of Technology (AUT)](https://aut.ac.ir/en)
+
+**B.Sc. in Computer Engineering**  
+[Shahrood University of Technology](https://shahroodut.ac.ir/fa/?lng=en)
+
+---
+
+## 📚 Publications
+
+### Design of a Low-Power Approximate Accelerator on FPGA Chips for Artificial Intelligence Applications
+
+*English title translated from the Persian title.*
+
+- **Author:** Nadia Sohrabi et al.
+- **Journal:** Iranian Journal of Electrical and Computer Engineering *(English translation of the Persian journal title)*
+- **Issue:** Volume 23, Issue 1, Spring 1404
+- **Publication date:** 1404/05/21 (Persian calendar)
+- **Article type:** Research article
+- **Link:** [Read the article](http://ijece.saminatech.ir/Article/48039)
+
+---
+
+## 🧠 Research Interests
+
+- FPGA-based Neural-Network Implementation
+- CNN Hardware Acceleration
+- Approximate Computing and Approximate Adders
+- RTL Design and Digital Systems
+- FPGA Implementation and Optimization
+
+---
+
+## 🛠️ Technical Skills
+
+### 🔹 FPGA & Digital Design
+
+![Verilog](https://img.shields.io/badge/Verilog-HDL-8A2BE2?style=for-the-badge)
+![Vivado](https://img.shields.io/badge/Xilinx-Vivado-orange?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-Tools-blue?style=for-the-badge)
+
+- Verilog HDL
+- RTL Design
+- FPGA Implementation
+- Xilinx Vivado
+- MATLAB
+- CNN / Neural-Network Hardware Acceleration
+
+### 🔹 Software Testing & Quality Assurance
+
+![Software Testing](https://img.shields.io/badge/Software-Testing-2E8B57?style=for-the-badge)
+
+- Manual Testing
+- API Testing
+
+### 🔹 Programming, Systems & Databases
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
+- C++
+- Docker
+- Linux Administration
+- **LPIC-1 Certified** — Linux House (Khaneh Linux)
+- SQL
+
+---
+
+## 🔬 Academic Research
+
+**Master's Thesis: Neural-Network Implementation on FPGA**
+
+Academic research focused on implementing a neural-network architecture on FPGA using Verilog HDL and FPGA development tools. Further details about the architecture, target FPGA, implementation approach, and experimental results will be added after reviewing the thesis.
+
+---
+
+## 💼 Professional Experience
+
+**Software Testing — Informatics Services Corporation**  
+**4 years**
+
+Professional experience in Software Testing and Quality Assurance, including:
+
+- Manual Testing
+- API Testing
+
+---
+
+## 🚀 Projects
+
+### Pars Banking Transactions — C++
+
+A small C++ project related to banking transactions. Additional technical details will be added when the project description and implementation details are documented.
+
+---
+
+## 🤝 Research & Collaboration
+
+I am interested in research collaboration related to:
+
+- FPGA-based Neural-Network Design
+- AI Hardware Acceleration
+- Approximate Computing
+- RTL Design and FPGA Optimization
+- Digital Hardware Systems
+
+---
+
+## 📫 Contact
+
+- **Email:** [Your professional email]
+- **LinkedIn:** [Your LinkedIn profile]
+- **GitHub:** [Your GitHub profile URL]
+
+---
+
+⭐ Always interested in learning, research, and meaningful technical collaboration.
