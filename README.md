@@ -102,7 +102,7 @@ The reported results show a 43.75% reduction in power consumption using approxim
 
 ### Pars Banking Transactions | C++
 
-A small C++ project related to banking transactions and transaction processing.
+A C++ project related to banking transactions and transaction processing.
 
 ---
 
