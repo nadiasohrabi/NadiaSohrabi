@@ -170,7 +170,7 @@ Interested in academic research and collaboration in FPGA design, approximate co
 
 ## 📫 Contact
 
-- **Email:** [nadia.sohrabi77"gmail.com]
+- **Email:** [nadia.sohrabi77@gmail.com]
 - **LinkedIn:** [https://www.linkedin.com/in/nadia-sohrabi-605b5927b?utm_source=share_via&utm_content=profile&utm_medium=member_ios]
 
 ---
