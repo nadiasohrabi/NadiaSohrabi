@@ -3,12 +3,6 @@
 
 # Nadia Sohrabi
 
-### Computer Architecture | FPGA | Software Testing
-
-![FPGA](https://img.shields.io/badge/FPGA-Design-7952B3?style=for-the-badge)
-![Verilog](https://img.shields.io/badge/Verilog-HDL-6F42C1?style=for-the-badge)
-![Software Testing](https://img.shields.io/badge/Software-Testing-198754?style=for-the-badge)
-
 </div>
 
 ---
