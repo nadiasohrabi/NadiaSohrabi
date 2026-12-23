@@ -122,9 +122,8 @@ I am interested in research collaboration related to:
 
 ## 📫 Contact
 
-- **Email:** [Your professional email]
-- **LinkedIn:** [Your LinkedIn profile]
-- **GitHub:** [Your GitHub profile URL]
+- **Email:** [nadia.sohrabi77"gmail.com]
+- **LinkedIn:** [https://www.linkedin.com/in/nadia-sohrabi-605b5927b?utm_source=share_via&utm_content=profile&utm_medium=member_ios]
 
 ---
 
